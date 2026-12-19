@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.png" alt="UnmappedMind GitHub Banner" width="100%">
+</p>
+
 # Hi, I'm UnmappedMind
 
 1337 student interested in cybersecurity and low-level programming.

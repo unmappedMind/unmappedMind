@@ -3,7 +3,6 @@
 </p>
 
 # Hi, I'm UnmappedMind
-# Hi, I'm UnmappedMind
 
 1337 student interested in cybersecurity and low-level programming.
 

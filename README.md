@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="UnmappedMind GitHub Banner" width="100%">
+  <img src="unmappedMind.jpg" alt="UnmappedMind GitHub Banner" width="100%">
 </p>
 
 # Hi, I'm UnmappedMind

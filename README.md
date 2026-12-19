@@ -1,23 +1,31 @@
 # Hi, I'm UnmappedMind
 
-1337 student interested in cybersecurity
-and low-level programming.
+1337 student interested in cybersecurity and low-level programming.
 
-## Currently learning
+## Currently Learning
 - C programming
 - Linux
 - Data structures and algorithms
 - Computer systems
-- Cybersecurity
 
 ## Projects
-- Libft
-- ft_printf
-- get_next_line
-- push_swap
+- [Libft](https://github.com/unmappedMind/libft)
+- [ft_printf](https://github.com/unmappedMind/ft_printf)
+- [get_next_line](https://github.com/unmappedMind/get_next_line)
+- [push_swap](https://github.com/unmappedMind/push_swap)
 
-## Interests
+## Technologies & Tools
+- C
+- Linux
+- Git & GitHub
+- Make
+- Bash
+
+## Areas of Interest
 - Cybersecurity
 - System programming
-- Linux
 - Reverse engineering
+- Network fundamentals
+
+## Current Focus
+Building strong foundations in computer science, systems programming and cybersecurity.
